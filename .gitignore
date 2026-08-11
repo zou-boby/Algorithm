@@ -1,0 +1,26 @@
+# C/C++ build outputs
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+build/
+cmake-build-*/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Local test data and temporary files
+*.tmp
+*.log
+input.txt
+output.txt
+
